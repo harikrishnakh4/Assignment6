@@ -1,0 +1,28 @@
+
+body {
+    background: #baecf7;
+    background: linear-gradient(0deg, rgba(186, 236, 247, 1) 0%, rgba(235, 159, 245, 1) 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button {
+    padding: 10px;
+    border-radius: 25px;
+    color: rgb(213, 19, 239);
+    background-color: rgb(174, 224, 241);
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px solid rgb(243, 109, 240);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button:hover{
+    background-color: rgb(212, 116, 225);
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
